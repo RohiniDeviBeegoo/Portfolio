@@ -863,7 +863,35 @@ section {
   color: #1B2A4A;
   padding: 0.25rem 0.75rem;
   border-radius: 50px;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.wip-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.wip-card {
+  background: var(--card-bg);
+  border: 1px solid var(--header-border);
+  border-radius: 16px;
+  padding: 1rem 1.5rem;
+  min-width: 200px;
+  text-align: center;
+}
+
+.wip-card h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.wip-type {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
 }
 
 /*=====Contact Section=====*/
