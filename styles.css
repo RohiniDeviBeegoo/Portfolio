@@ -847,6 +847,25 @@ section {
   opacity: 0.7;
 }
 
+.projects-subheading {
+  margin-top: 4rem;
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+}
+
+.status-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  background: var(--accent);
+  color: #1B2A4A;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
+}
+
 /*=====Contact Section=====*/
 .contact-links {
   display: flex;
